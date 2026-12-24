@@ -46,6 +46,8 @@ body:has(#kart:not([hidden])) :is(#tuslar,#dokun){opacity:0}
 #cv .oyunda{display:none}
 #cv section{break-inside:avoid}
 #kart strong{color:#0b5a7a}
-#hud{display:flex;align-items:baseline;gap:14px;padding:7px 14px 9px;max-width:calc(100vw - 340px)}.sayac{white-space:nowrap;font-size:26px}#gorev{margin:0;font-size:21px}
+#hud{display:flex;align-items:baseline;gap:14px;padding:7px 14px 9px;max-width:calc(100vw - 470px)}.sayac{white-space:nowrap;font-size:26px;flex:none}#gorev{margin:0;font-size:21px}
 .ipucsuz :is(#tuslar,#dokun){opacity:0}
 @media(max-width:760px){#hud{max-width:calc(100vw - 32px);gap:10px;padding:6px 12px 8px}.sayac{font-size:22px}#gorev{font-size:19px}}
+@media(max-width:430px){#menu{gap:10px}#menu>button,summary{padding:0 9px;font-size:20px;white-space:nowrap}}
+@media(max-width:350px){#menu{gap:8px}#menu>button,summary{padding:0 6px;font-size:18px}}
