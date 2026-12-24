@@ -2,68 +2,52 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Ömer Can Sercan</title>
-<meta name="description" content="Ömer Can Sercan, bilgisayar mühendisi. Kas sinyallerinden el hareketi tanıma ve yapay zeka.">
+<meta name="description" content="Ömer Can Sercan, bilgisayar mühendisi. İçinde gezilen bir CV.">
+<meta name="theme-color" content="#1c5a78">
 <link rel="canonical" href="https://omercansercan.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+15&display=swap">
 <link rel="stylesheet" href="stil.css">
-<script>document.documentElement.classList.add('js');try{const l=localStorage.getItem('dil');if(l==='en')document.documentElement.lang='en'}catch(e){}</script>
+<script>try{if(localStorage.getItem('dil')==='en')document.documentElement.lang='en'}catch(e){}</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
 </head>
-<body>
-<a class="atla" href="#icerik"><span lang="tr">İçeriğe geç</span><span lang="en">Skip to content</span></a>
-<header>
-  <a class="ad" href="#overview">Ömer Can Sercan</a>
-  <nav aria-label="Bölümler / Sections">
-    <a href="#overview"><span lang="tr">Genel</span><span lang="en">Overview</span></a>
-    <a href="#research"><span lang="tr">Araştırma</span><span lang="en">Research</span></a>
-    <a href="#projects"><span lang="tr">Projeler</span><span lang="en">Projects</span></a>
-    <a href="#education"><span lang="tr">Eğitim</span><span lang="en">Education</span></a>
-    <a href="#contact"><span lang="tr">İletişim</span><span lang="en">Contact</span></a>
-  </nav>
+<body class="giris">
+<div id="sahne"><canvas id="tuval" aria-label="Oyun alanı / Game area"></canvas></div>
+<div id="etiketler" aria-hidden="true"></div>
+
+<div id="ekran">
+  <h1>Ömer Can<br>Sercan</h1>
+  <p><span lang="tr">Bilgisayar mühendisi. Bu benim CV’m, içinde gezebilirsin.</span><span lang="en">Computer engineer. This is my CV, and you can walk around in it.</span></p>
+  <div class="dugmeler"><button id="basla" class="ana" type="button" disabled><span lang="tr">Yükleniyor</span><span lang="en">Loading</span></button>
+  <button class="cvac" type="button"><span lang="tr">Düz CV’yi aç</span><span lang="en">Open plain CV</span></button></div>
+</div>
+
+<div id="hud">
+  <div class="sayac"><span id="sayfa"></span><span id="cay"></span></div>
+  <p id="gorev" role="status"></p>
+</div>
+<div id="menu">
+  <details id="harita"><summary><span lang="tr">Harita</span><span lang="en">Map</span></summary><div id="yerler"></div></details>
+  <button class="cvac" type="button"><span lang="tr">Düz CV</span><span lang="en">Plain CV</span></button>
   <button id="dil" type="button"><span lang="tr" aria-label="Switch to English">EN</span><span lang="en" aria-label="Türkçeye geç">TR</span></button>
-</header>
+</div>
+<button id="eylem" type="button" hidden></button>
+<div id="kart" role="dialog" aria-modal="false" aria-labelledby="kbaslik" hidden><h2 id="kbaslik"></h2><div id="kmetin"></div><button id="kkapat" type="button" class="ana"></button></div>
+<p id="tuslar"><span lang="tr">WASD veya oklar: yürü. Shift: koş. Boşluk: zıpla. E: incele. Fareyle basılı tutarak da yürüyebilirsin.</span><span lang="en">WASD or arrows: walk. Shift: run. Space: jump. E: inspect. You can also hold the mouse to walk.</span></p>
+<p id="dokun"><span lang="tr">Yürümek için ekrana basılı tut.</span><span lang="en">Touch and hold to walk.</span></p>
 
-<main id="icerik" tabindex="-1">
-<section id="overview">
-  <h1>Ömer Can <br>Sercan</h1>
-  <p class="giris"><span lang="tr">Bilgisayar mühendisiyim. Kas sinyallerinden el hareketi tanıma ve yapay zeka ile ilgileniyorum.</span><span lang="en">I’m a computer engineer interested in artificial intelligence and in recognising hand gestures from muscle signals.</span></p>
-  <p class="baglar"><a href="https://github.com/omercansercan">GitHub</a></p>
-</section>
-
-<section id="research">
-  <h2><span lang="tr">Araştırma</span><span lang="en">Research</span></h2>
-  <article class="satir"><div class="yan"><span lang="tr">Proje</span><span lang="en">Project</span></div>
-    <div><h3><span lang="tr">sEMG ile el hareketi sınıflandırma</span><span lang="en">Hand gesture classification from sEMG</span></h3>
-      <p><span lang="tr">Yüzey elektromiyografisi sinyallerinden yapılan hareketi tanımak.</span><span lang="en">Recognising the gesture being made from surface electromyography signals.</span></p>
-      <p><a href="https://github.com/omercansercan/semg-gesture-classification"><span lang="tr">GitHub’da gör</span><span lang="en">View on GitHub</span></a></p></div></article>
-</section>
-
-<section id="projects">
-  <h2><span lang="tr">Projeler</span><span lang="en">Projects</span></h2>
-  <article class="satir"><div class="yan">2026</div>
-    <div><h3>omercansercan.com</h3>
-      <p><span lang="tr">Bu site. Kütüphane kullanmayan HTML, CSS ve JavaScript; iki dilli, klavyeyle gezilebilir, yazdırınca CV’ye dönüşür.</span><span lang="en">This site. HTML, CSS and JavaScript with no libraries; bilingual, keyboard friendly, and it prints as a CV.</span></p>
-      <p><a href="https://github.com/omercansercan/omercansercan.github.io"><span lang="tr">Kaynak kodu</span><span lang="en">Source code</span></a></p></div></article>
-</section>
-
-<section id="education">
-  <h2><span lang="tr">Eğitim</span><span lang="en">Education</span></h2>
-  <article class="satir"><div class="yan"><span lang="tr">Lisans</span><span lang="en">BSc</span></div>
-    <div><h3><span lang="tr">Gazi Üniversitesi</span><span lang="en">Gazi University</span></h3>
-      <p><span lang="tr">Bilgisayar Mühendisliği</span><span lang="en">Computer Engineering</span></p></div></article>
-</section>
-
-<section id="contact">
-  <h2><span lang="tr">İletişim</span><span lang="en">Contact</span></h2>
-  <ul class="dizin">
-    <li><a href="https://github.com/omercansercan"><strong>GitHub</strong><span>omercansercan</span></a></li>
-  </ul>
-</section>
-</main>
-<footer><button id="yazdir" type="button"><span lang="tr">CV olarak yazdır</span><span lang="en">Print as CV</span></button></footer>
-<script src="site.js"></script>
+<dialog id="cv">
+  <form method="dialog"><button><span lang="tr">Kapat</span><span lang="en">Close</span></button><button type="button" id="yazdir"><span lang="tr">Yazdır</span><span lang="en">Print</span></button></form>
+  <h1>Ömer Can Sercan</h1>
+  <p><span lang="tr">Bilgisayar mühendisiyim. Yapay zeka ile ilgileniyorum.</span><span lang="en">I’m a computer engineer interested in artificial intelligence.</span></p>
+  <section data-yer="egitim"><h2><span lang="tr">Eğitim</span><span lang="en">Education</span></h2><p><strong><span lang="tr">Gazi Üniversitesi</span><span lang="en">Gazi University</span></strong><br><span lang="tr">Bilgisayar Mühendisliği, lisans</span><span lang="en">BSc, Computer Engineering</span></p></section>
+  <section data-yer="arastirma"><h2><span lang="tr">Araştırma</span><span lang="en">Research</span></h2><p><span lang="tr">İlgi alanım yapay zeka. Çalışmalarım hazır oldukça burada yer alacak.</span><span lang="en">My interest is artificial intelligence. My work will appear here as it is ready.</span></p></section>
+  <section data-yer="proje"><h2><span lang="tr">Projeler</span><span lang="en">Projects</span></h2><p><strong>omercansercan.com</strong>, 2026<br><span lang="tr">Şu an içinde gezdiğin ada. Three.js ile gerçek zamanlı 3D; piksel görünümü, kenar çizgileri ve su için yazılmış shader’lar.</span><span lang="en">The island you are walking on. Real-time 3D with Three.js, and custom shaders for the pixel look, outlines and water.</span></p><p><a href="https://github.com/omercansercan/omercansercan.github.io"><span lang="tr">Kaynak kodu</span><span lang="en">Source code</span></a></p></section>
+  <section data-yer="deneyim"><h2><span lang="tr">Deneyim</span><span lang="en">Experience</span></h2><p><span lang="tr">Bu bina hâlâ yapım aşamasında. Deneyimlerimi yakında ekliyorum.</span><span lang="en">This building is still going up. I’m adding my experience soon.</span></p></section>
+  <section data-yer="iletisim"><h2><span lang="tr">İletişim</span><span lang="en">Contact</span></h2><p><a href="https://github.com/omercansercan">github.com/omercansercan</a></p></section>
+</dialog>
+<script type="module" src="oyun.js"></script>
 </body>
 </html>
