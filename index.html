@@ -3,43 +3,67 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ömer Can Sercan | Bilgisayar Mühendisi</title>
-<meta name="description" content="Ömer Can Sercan, bilgisayar mühendisi.">
-<style>
-:root{--zemin:#fff;--yazi:#1b1d21;--soluk:#5d636e;--cizgi:#dfe2e7;--link:#0b57b0;--eksik:#fff3c4;color-scheme:light dark}
-@media(prefers-color-scheme:dark){:root{--zemin:#15171b;--yazi:#e9ebee;--soluk:#a0a7b3;--cizgi:#30343c;--link:#8fbcff;--eksik:#4a3f14}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--zemin);color:var(--yazi);font:1.0625rem/1.6 "Segoe UI",system-ui,-apple-system,sans-serif}
-.sayfa{width:min(800px,100% - 2.5rem);margin:auto;padding-block:clamp(2.5rem,8vw,5.5rem)}
-h1,h2,h3,p,ul{margin:0}
-h1{font-size:clamp(2.1rem,6vw,3rem);line-height:1.1;letter-spacing:-.025em;font-weight:650}
-.unvan{font-size:1.2rem;color:var(--soluk);margin-top:.35rem}
-.iletisim{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;margin-top:1.1rem}
-a{color:var(--link);text-underline-offset:.2em}
-a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
-section{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:1.5rem;border-top:1px solid var(--cizgi);padding-top:1.6rem;margin-top:2.2rem}
-h2{font-size:1.0625rem;font-weight:650}
-h3{font-size:1.0625rem;font-weight:650}
-.kayit+.kayit{margin-top:1.5rem}
-.ust{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1.5rem}
-.tarih,.alt{color:var(--soluk)}
-.kayit p+p{margin-top:.3rem}
-mark{background:var(--eksik);color:inherit;padding:0 .25em;border-radius:3px}
-@media(max-width:600px){section{grid-template-columns:minmax(0,1fr);gap:.7rem}}
-@media print{:root{--zemin:#fff;--yazi:#000;--soluk:#444;--cizgi:#bbb;--link:#000}@page{margin:16mm}body{font-size:10.5pt}.sayfa{width:100%;padding:0}section{margin-top:1.1rem;padding-top:.9rem}.kayit{break-inside:avoid}}
-</style>
+<title>Ömer Can Sercan</title>
+<meta name="description" content="Ömer Can Sercan, bilgisayar mühendisi. Kas sinyallerinden el hareketi tanıma ve yapay zeka.">
+<link rel="canonical" href="https://omercansercan.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="stil.css">
+<script>document.documentElement.classList.add('js');try{const l=localStorage.getItem('dil');if(l==='en')document.documentElement.lang='en'}catch(e){}</script>
 </head>
 <body>
-<main class="sayfa">
-  <header>
-    <h1>Ömer Can Sercan</h1>
-    <p class="unvan">Bilgisayar Mühendisi</p>
-    <p class="iletisim"><a href="https://github.com/omercansercan">GitHub</a></p>
-  </header>
+<a class="atla" href="#icerik"><span lang="tr">İçeriğe geç</span><span lang="en">Skip to content</span></a>
+<header>
+  <a class="ad" href="#overview">Ömer Can Sercan</a>
+  <nav aria-label="Bölümler / Sections">
+    <a href="#overview"><span lang="tr">Genel</span><span lang="en">Overview</span></a>
+    <a href="#research"><span lang="tr">Araştırma</span><span lang="en">Research</span></a>
+    <a href="#projects"><span lang="tr">Projeler</span><span lang="en">Projects</span></a>
+    <a href="#education"><span lang="tr">Eğitim</span><span lang="en">Education</span></a>
+    <a href="#contact"><span lang="tr">İletişim</span><span lang="en">Contact</span></a>
+  </nav>
+  <button id="dil" type="button"><span lang="tr" aria-label="Switch to English">EN</span><span lang="en" aria-label="Türkçeye geç">TR</span></button>
+</header>
 
-  <section><h2>Hakkımda</h2>
-    <p>Bilgisayar mühendisiyim. Yapay zeka alanına ilgi duyuyorum.</p>
-  </section>
+<main id="icerik" tabindex="-1">
+<section id="overview">
+  <h1>Ömer Can <br>Sercan</h1>
+  <p class="giris"><span lang="tr">Bilgisayar mühendisiyim. Kas sinyallerinden el hareketi tanıma ve yapay zeka ile ilgileniyorum.</span><span lang="en">I’m a computer engineer interested in artificial intelligence and in recognising hand gestures from muscle signals.</span></p>
+  <p class="baglar"><a href="https://github.com/omercansercan">GitHub</a></p>
+</section>
+
+<section id="research">
+  <h2><span lang="tr">Araştırma</span><span lang="en">Research</span></h2>
+  <article class="satir"><div class="yan"><span lang="tr">Proje</span><span lang="en">Project</span></div>
+    <div><h3><span lang="tr">sEMG ile el hareketi sınıflandırma</span><span lang="en">Hand gesture classification from sEMG</span></h3>
+      <p><span lang="tr">Yüzey elektromiyografisi sinyallerinden yapılan hareketi tanımak.</span><span lang="en">Recognising the gesture being made from surface electromyography signals.</span></p>
+      <p><a href="https://github.com/omercansercan/semg-gesture-classification"><span lang="tr">GitHub’da gör</span><span lang="en">View on GitHub</span></a></p></div></article>
+</section>
+
+<section id="projects">
+  <h2><span lang="tr">Projeler</span><span lang="en">Projects</span></h2>
+  <article class="satir"><div class="yan">2026</div>
+    <div><h3>omercansercan.com</h3>
+      <p><span lang="tr">Bu site. Kütüphane kullanmayan HTML, CSS ve JavaScript; iki dilli, klavyeyle gezilebilir, yazdırınca CV’ye dönüşür.</span><span lang="en">This site. HTML, CSS and JavaScript with no libraries; bilingual, keyboard friendly, and it prints as a CV.</span></p>
+      <p><a href="https://github.com/omercansercan/omercansercan.github.io"><span lang="tr">Kaynak kodu</span><span lang="en">Source code</span></a></p></div></article>
+</section>
+
+<section id="education">
+  <h2><span lang="tr">Eğitim</span><span lang="en">Education</span></h2>
+  <article class="satir"><div class="yan"><span lang="tr">Lisans</span><span lang="en">BSc</span></div>
+    <div><h3><span lang="tr">Gazi Üniversitesi</span><span lang="en">Gazi University</span></h3>
+      <p><span lang="tr">Bilgisayar Mühendisliği</span><span lang="en">Computer Engineering</span></p></div></article>
+</section>
+
+<section id="contact">
+  <h2><span lang="tr">İletişim</span><span lang="en">Contact</span></h2>
+  <ul class="dizin">
+    <li><a href="https://github.com/omercansercan"><strong>GitHub</strong><span>omercansercan</span></a></li>
+  </ul>
+</section>
 </main>
+<footer><button id="yazdir" type="button"><span lang="tr">CV olarak yazdır</span><span lang="en">Print as CV</span></button></footer>
+<script src="site.js"></script>
 </body>
 </html>
