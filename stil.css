@@ -16,12 +16,12 @@ button.ana{background:var(--sari)}button.ana:hover{background:#ffe27d}button:dis
 #hud,#menu,#tuslar,#dokun,#etiketler{transition:opacity .4s}
 .giris #hud,.giris #menu,.giris #tuslar,.giris #dokun,.giris #etiketler{opacity:0;visibility:hidden}
 body:not(.giris) #ekran{display:none}
-#hud{position:fixed;left:16px;top:16px;padding:10px 16px 12px;background:#14232ecc;max-width:min(400px,55vw);text-shadow:2px 2px 0 var(--koyu)}
+#hud{position:fixed;left:16px;top:16px;padding:10px 16px 12px;background:#14232ecc;max-width:min(440px,55vw);text-shadow:2px 2px 0 var(--koyu)}
 .sayac{display:flex;gap:20px;font-size:30px;font-weight:400}.sayac span:first-child{color:var(--sari)}
 #gorev{margin-top:4px;line-height:1.25}
 #menu{position:fixed;right:20px;top:20px;display:flex;gap:14px;align-items:flex-start}
 details{position:relative}summary{list-style:none;display:flex;align-items:center}summary::-webkit-details-marker{display:none}
-#yerler{position:absolute;right:0;top:56px;display:grid;gap:9px;width:max-content;z-index:3}#yerler button{text-align:left}
+#panel{position:absolute;right:0;top:58px;width:min(400px,calc(100vw - 32px));max-height:calc(100vh - 110px);overflow:auto;background:#14232ef2;padding:14px 18px 20px;z-index:3}#panel p{margin:8px 0 8px;color:var(--sari)}#panel p:first-child{margin-top:0}#panel div{display:grid;grid-template-columns:1fr 1fr;gap:12px}#panel button{text-align:left;padding-inline:10px;font-size:20px;box-shadow:none}
 #etiketler div{position:fixed;left:0;top:0;font-size:19px;font-weight:400;white-space:nowrap;text-shadow:2px 2px 0 var(--koyu),-1px -1px 0 var(--koyu);will-change:transform;pointer-events:none}
 #etiketler .tamam{color:var(--sari)}
 #eylem{position:fixed;left:50%;bottom:86px;transform:translateX(-50%);background:var(--sari);font-size:21px;min-height:50px}
@@ -41,3 +41,6 @@ details{position:relative}summary{list-style:none;display:flex;align-items:cente
 body:has(#kart:not([hidden])) :is(#tuslar,#dokun){opacity:0}
 #etiketler div{padding:3px 9px 4px;background:#14232ecc;text-shadow:none}
 @media screen and (max-width:760px){.giris #sahne::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#14232ee6 45%)}}
+#sure{font-size:32px;color:var(--sari);line-height:1.1;margin-top:4px}
+@media(max-width:760px){.sayac{gap:14px;font-size:25px}#ekran .dugmeler{gap:12px}}
+@media(max-width:760px){#panel{position:fixed;left:16px;right:16px;top:74px;width:auto}}

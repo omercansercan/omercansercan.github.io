@@ -21,21 +21,23 @@
   <h1>Ömer Can<br>Sercan</h1>
   <p><span lang="tr">Bilgisayar mühendisi. Bu benim CV’m, içinde gezebilirsin.</span><span lang="en">Computer engineer. This is my CV, and you can walk around in it.</span></p>
   <div class="dugmeler"><button id="basla" class="ana" type="button" disabled><span lang="tr">Yükleniyor</span><span lang="en">Loading</span></button>
-  <button class="cvac" type="button"><span lang="tr">Düz CV’yi aç</span><span lang="en">Open plain CV</span></button></div>
+  <button class="cvac" type="button"><span lang="tr">Düz CV’yi aç</span><span lang="en">Open plain CV</span></button>
+  <button class="kiy" type="button"><span lang="tr">Kıyafet değiştir</span><span lang="en">Change outfit</span></button></div>
 </div>
 
 <div id="hud">
-  <div class="sayac"><span id="sayfa"></span><span id="cay"></span></div>
+  <div class="sayac"><span id="sayfa"></span><span id="cay"></span><span id="etks"></span></div>
   <p id="gorev" role="status"></p>
+  <p id="sure" hidden></p>
 </div>
 <div id="menu">
-  <details id="harita"><summary><span lang="tr">Harita</span><span lang="en">Map</span></summary><div id="yerler"></div></details>
+  <details id="harita"><summary><span lang="tr">Menü</span><span lang="en">Menu</span></summary><div id="panel"><p><span lang="tr">CV</span><span lang="en">CV</span></p><div id="yerler"></div><p><span lang="tr">Etkinlikler</span><span lang="en">Activities</span></p><div id="yetk"></div><p><span lang="tr">Ayarlar</span><span lang="en">Settings</span></p><div><button class="kiy" type="button"><span lang="tr">Kıyafet değiştir</span><span lang="en">Change outfit</span></button><button id="ses" type="button"></button></div></div></details>
   <button class="cvac" type="button"><span lang="tr">Düz CV</span><span lang="en">Plain CV</span></button>
   <button id="dil" type="button"><span lang="tr" aria-label="Switch to English">EN</span><span lang="en" aria-label="Türkçeye geç">TR</span></button>
 </div>
 <button id="eylem" type="button" hidden></button>
 <div id="kart" role="dialog" aria-modal="false" aria-labelledby="kbaslik" hidden><h2 id="kbaslik"></h2><div id="kmetin"></div><button id="kkapat" type="button" class="ana"></button></div>
-<p id="tuslar"><span lang="tr">WASD veya oklar: yürü. Shift: koş. Boşluk: zıpla. E: incele. Fareyle basılı tutarak da yürüyebilirsin.</span><span lang="en">WASD or arrows: walk. Shift: run. Space: jump. E: inspect. You can also hold the mouse to walk.</span></p>
+<p id="tuslar"><span lang="tr">WASD veya oklar: yürü. Shift: koş. Boşluk: zıpla. E: etkileşim. C: kıyafet. Fareyle basılı tutarak da yürüyebilirsin.</span><span lang="en">WASD or arrows: walk. Shift: run. Space: jump. E: interact. C: outfit. You can also hold the mouse to walk.</span></p>
 <p id="dokun"><span lang="tr">Yürümek için ekrana basılı tut.</span><span lang="en">Touch and hold to walk.</span></p>
 
 <dialog id="cv">
