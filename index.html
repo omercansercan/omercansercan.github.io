@@ -26,9 +26,8 @@
 </div>
 
 <div id="hud">
-  <div class="sayac"><span id="sayfa"></span><span id="cay"></span><span id="etks"></span></div>
+  <div class="sayac"><span id="sayfa"></span></div>
   <p id="gorev" role="status"></p>
-  <p id="sure" hidden></p>
 </div>
 <div id="menu">
   <details id="harita"><summary><span lang="tr">Menü</span><span lang="en">Menu</span></summary><div id="panel"><p><span lang="tr">CV</span><span lang="en">CV</span></p><div id="yerler"></div><p><span lang="tr">Etkinlikler</span><span lang="en">Activities</span></p><div id="yetk"></div><p><span lang="tr">Ayarlar</span><span lang="en">Settings</span></p><div><button class="kiy" type="button"><span lang="tr">Kıyafet değiştir</span><span lang="en">Change outfit</span></button><button id="ses" type="button"></button><button class="yk" data-k="1.3" type="button"><span lang="tr">Yakınlaş +</span><span lang="en">Zoom in +</span></button><button class="yk" data-k="0.77" type="button"><span lang="tr">Uzaklaş −</span><span lang="en">Zoom out −</span></button></div></div></details>
@@ -37,8 +36,8 @@
 </div>
 <button id="eylem" type="button" hidden></button>
 <div id="kart" role="dialog" aria-modal="false" aria-labelledby="kbaslik" hidden><h2 id="kbaslik"></h2><div id="kmetin"></div><button id="kkapat" type="button" class="ana"></button></div>
-<p id="tuslar"><span lang="tr">WASD veya oklar: yürü. Shift: koş. Boşluk: zıpla. E: etkileşim. C: kıyafet. Tekerlek veya +/-: yakınlaştır. Fareyle basılı tutarak da yürüyebilirsin.</span><span lang="en">WASD or arrows: walk. Shift: run. Space: jump. E: interact. C: outfit. Wheel or +/-: zoom. You can also hold the mouse to walk.</span></p>
-<p id="dokun"><span lang="tr">Yürümek için ekrana basılı tut. İki parmakla yakınlaştır.</span><span lang="en">Touch and hold to walk. Pinch to zoom.</span></p>
+<p id="tuslar"><span lang="tr">WASD: yürü, E: incele</span><span lang="en">WASD: walk, E: inspect</span></p>
+<p id="dokun"><span lang="tr">Yürümek için ekrana basılı tut</span><span lang="en">Touch and hold to walk</span></p>
 
 <dialog id="cv">
   <form method="dialog"><button><span lang="tr">Kapat</span><span lang="en">Close</span></button><button type="button" id="yazdir"><span lang="tr">Yazdır</span><span lang="en">Print</span></button></form>
@@ -50,11 +49,12 @@
     <p><strong><span lang="tr">Bağımsız Yazılım Geliştirici</span><span lang="en">Independent Software Developer</span></strong><br><span lang="tr">Serbest, uzaktan, Ocak 2023 – Nisan 2024<br>Yerel işletmelere uçtan uca teknik destek verdim, donanım ve yazılım sorunlarını çözdüm.</span><span lang="en">Freelance, remote, January 2023 – April 2024<br>Provided end-to-end technical support to local businesses and resolved hardware and software issues.</span></p></section>
   <section data-yer="arastirma"><h2><span lang="tr">Araştırma</span><span lang="en">Research</span></h2><p><strong><span lang="tr">İlgi alanlarım</span><span lang="en">Research interests</span></strong><br><span lang="tr">Su altı akustiği, sinyal işleme ve yapay zeka. Özellikle gemilerin seslerinden tanınması ilgimi çekiyor.</span><span lang="en">Underwater acoustics, signal processing and artificial intelligence. I am especially interested in recognising ships from the sound they make.</span></p></section>
   <section data-ek="proje"><h2><span lang="tr">Yetenekler</span><span lang="en">Skills</span></h2><p>Python, C++, PostgreSQL, Git</p></section>
-  <section data-yer="proje"><h2><span lang="tr">Projeler</span><span lang="en">Projects</span></h2><p><strong>omercansercan.com</strong>, 2026<br><span lang="tr">Bir CV’yi gezilebilir hale getiren gerçek zamanlı 3D piksel ada. Three.js, iki dil, beş etkinlik.</span><span lang="en">A real-time 3D pixel island that turns a CV into a place you can walk around. Three.js, two languages, five activities.</span><br><a href="https://github.com/omercansercan/omercansercan.github.io"><span lang="tr">Kaynak kodu</span><span lang="en">Source code</span></a></p>
+  <section data-yer="proje"><h2><span lang="tr">Projeler</span><span lang="en">Projects</span></h2><p><strong>omercansercan.com</strong>, 2026<br><span lang="tr">Bir CV’yi gezilebilir hale getiren gerçek zamanlı 3D piksel ada. Three.js, iki dil, üç etkinlik.</span><span lang="en">A real-time 3D pixel island that turns a CV into a place you can walk around. Three.js, two languages, three activities.</span><br><a href="https://github.com/omercansercan/omercansercan.github.io"><span lang="tr">Kaynak kodu</span><span lang="en">Source code</span></a></p>
     <p><strong><span lang="tr">Sırada: Gemi sesi tanıma</span><span lang="en">Up next: Ship sound recognition</span></strong><br><span lang="tr">Planlama aşamasında. Su altı ses kayıtlarından gemi türünü yapay zekayla ayırt etmek; DeepShip ve ShipsEar gibi araştırmaya açık veri setleriyle.</span><span lang="en">In planning. Telling ship types apart from underwater recordings with machine learning, using research datasets such as DeepShip and ShipsEar.</span></p></section>
   <section data-yer="egitim"><h2><span lang="tr">Eğitim</span><span lang="en">Education</span></h2><p><strong><span lang="tr">Gazi Üniversitesi</span><span lang="en">Gazi University</span></strong><br><span lang="tr">Bilgisayar Mühendisliği, lisans<br>Ekim 2023 – Haziran 2027 (beklenen)<br>Not ortalaması 3,15</span><span lang="en">BSc, Computer Engineering<br>October 2023 – June 2027 (expected)<br>GPA 3.15</span></p></section>
   <section data-yer="wisconsin"><h2><span lang="tr">Yurt dışı</span><span lang="en">Abroad</span></h2><p><strong>Work and Travel, Door County, Wisconsin, <span lang="tr">ABD</span><span lang="en">USA</span></strong><br><span lang="tr">2025, 4 ay<br>Prince of Pierogi ve Drömhus’ta restoran ekibinde çalıştım. Boş zamanımda yerel yazılım topluluklarının etkinliklerine katıldım.</span><span lang="en">2025, 4 months<br>Worked on the restaurant teams at Prince of Pierogi and Drömhus, and took part in local software community events in my free time.</span></p></section>
   <section data-ek="egitim"><h2><span lang="tr">Diller</span><span lang="en">Languages</span></h2><p><span lang="tr">Türkçe (ana dil), İngilizce (C1), İspanyolca (başlangıç)</span><span lang="en">Turkish (native), English (C1), Spanish (beginner)</span></p></section>
+  <section><h2><span lang="tr">İlgi alanları</span><span lang="en">Interests</span></h2><p><span lang="tr">Piyano</span><span lang="en">Piano</span></p></section>
   <section data-yer="iletisim"><h2><span lang="tr">İletişim</span><span lang="en">Contact</span></h2><p><a href="mailto:iletisim@omercansercan.com">iletisim@omercansercan.com</a></p><p><a href="https://www.linkedin.com/in/omer-can-sercan-3627b7381/">LinkedIn</a></p><p><a href="https://github.com/omercansercan">GitHub</a></p></section>
 </dialog>
 <script type="module" src="oyun.js"></script>
