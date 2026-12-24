@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ömer Can Sercan | Bilgisayar Mühendisi</title>
+<meta name="description" content="Ömer Can Sercan, bilgisayar mühendisi.">
+<style>
+:root{--zemin:#fff;--yazi:#1b1d21;--soluk:#5d636e;--cizgi:#dfe2e7;--link:#0b57b0;--eksik:#fff3c4;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--zemin:#15171b;--yazi:#e9ebee;--soluk:#a0a7b3;--cizgi:#30343c;--link:#8fbcff;--eksik:#4a3f14}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);color:var(--yazi);font:1.0625rem/1.6 "Segoe UI",system-ui,-apple-system,sans-serif}
+.sayfa{width:min(800px,100% - 2.5rem);margin:auto;padding-block:clamp(2.5rem,8vw,5.5rem)}
+h1,h2,h3,p,ul{margin:0}
+h1{font-size:clamp(2.1rem,6vw,3rem);line-height:1.1;letter-spacing:-.025em;font-weight:650}
+.unvan{font-size:1.2rem;color:var(--soluk);margin-top:.35rem}
+.iletisim{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;margin-top:1.1rem}
+a{color:var(--link);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+section{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:1.5rem;border-top:1px solid var(--cizgi);padding-top:1.6rem;margin-top:2.2rem}
+h2{font-size:1.0625rem;font-weight:650}
+h3{font-size:1.0625rem;font-weight:650}
+.kayit+.kayit{margin-top:1.5rem}
+.ust{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1.5rem}
+.tarih,.alt{color:var(--soluk)}
+.kayit p+p{margin-top:.3rem}
+mark{background:var(--eksik);color:inherit;padding:0 .25em;border-radius:3px}
+@media(max-width:600px){section{grid-template-columns:minmax(0,1fr);gap:.7rem}}
+@media print{:root{--zemin:#fff;--yazi:#000;--soluk:#444;--cizgi:#bbb;--link:#000}@page{margin:16mm}body{font-size:10.5pt}.sayfa{width:100%;padding:0}section{margin-top:1.1rem;padding-top:.9rem}.kayit{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main class="sayfa">
+  <header>
+    <h1>Ömer Can Sercan</h1>
+    <p class="unvan">Bilgisayar Mühendisi</p>
+    <p class="iletisim"><a href="https://github.com/omercansercan">GitHub</a></p>
+  </header>
+
+  <section><h2>Hakkımda</h2>
+    <p>Bilgisayar mühendisiyim. Yapay zeka alanına ilgi duyuyorum.</p>
+  </section>
+</main>
+</body>
+</html>
