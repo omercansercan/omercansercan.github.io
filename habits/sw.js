@@ -1,5 +1,5 @@
 // internetsiz açılış: şifreli sayfanın son hali telefonda durur. İnternet varsa her zaman yenisi alınır. Kayıtlar ve eşitleme buradan geçmez.
-const AD = 'habits-1', FONT = ['https://fonts.googleapis.com', 'https://fonts.gstatic.com'];
+const AD = 'habits-2', FONT = ['https://fonts.googleapis.com', 'https://fonts.gstatic.com'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(AD).then(c => c.addAll(['/habits/', '/habits/ikon.png', '/habits/ikon-180.png'].map(u => new Request(u, { cache: 'reload' }))))); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('habits-') && k !== AD).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
